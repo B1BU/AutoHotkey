@@ -23,3 +23,9 @@ RAlt & e:: Run(A_AhkRoot)         ; Open AutoHotkey folder
 RAlt & v:: VSCode.Open(A_AhkRoot) ; Edit AutoHotkey folder
 
 RAlt & s:: Apps['AHK Spy'].Run()  ; Open AutoHotkey Window Spy
+
+RAlt & p:: {
+	MouseGetPos(&X, &Y)
+	A_Clipboard := X ', ' Y
+	SoundPlay('*48')
+}
