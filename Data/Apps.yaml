@@ -3,7 +3,7 @@ Explorer:
   path: explorer.exe
   title: ahk_class CabinetWClass
 Desktop:
-  title: ahk_class WorkerW
+  title: Program Manager ahk_class Progman
 Terminal:
   path: wt
   args: -M

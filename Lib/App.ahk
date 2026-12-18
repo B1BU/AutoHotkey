@@ -6,6 +6,8 @@
 #Include Lib\Files.ahk
 
 class AppClass {
+	DesktopTitle := 'Program Manager ahk_class Progman'
+
 	static placeholders := Map(
 		'ProgramFiles',    A_ProgramFiles,
 		'ProgramFilesx86', A_ProgramFilesx86,
@@ -79,6 +81,7 @@ class AppClass {
 
 	Minimize() {
 		try WinMinimize(this.title)
+		WinActivate(this.DesktopTitle)
 	}
 
 	Close() {
